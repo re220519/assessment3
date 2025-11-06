@@ -1,0 +1,30 @@
+<!--Click a button to count how many times it has been clicked and display the number.-->
+<!DOCTYPE html>
+<html lan="en">
+    <head>
+        <metaname="viewport";width=content-width;inital-scale=1.0>
+        <title>TASKNINE</title>
+    </head>
+    <body>
+        <button id="btn">Click</button>
+        <div id="container"></div>
+        <script>
+            const button1=document.getElementById("btn");
+            const containerone=document.getElementById("container")
+            button1.addEventListener("click",count)
+            function count(n){
+                let count=0;
+                let i=1;
+                for(let i=1;i<n;i++){
+                   count++ 
+                }
+                console.log(count);
+            }
+            const para=document.createElement("p");
+            para.innerHtml=count;
+            containerone.appendChild("para");
+
+        </script>
+
+    </body>
+</html>
